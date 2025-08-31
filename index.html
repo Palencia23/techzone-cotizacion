@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda TechZone</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <header class="banner">
+    <img src="imagenes/logo.png" alt="Logo de la tienda" class="logo">
+    <h1>Bienvenidos a TechZone</h1>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="#tienda">Nuestra Tienda On-line</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contáctenos</a></li>
+      <li><a href="#cotizacion">Solicitud de Cotización</a></li>
+    </ul>
+  </nav>
+
+  <section id="tienda" class="seccion">
+    <h2>Nuestra Tienda On-line</h2>
+    <p>Somos una tienda apasionada por la tecnología. Fundada por <strong>Albert Steve Ballestero Fortich</strong> y <strong>Eduard Palencia Lopesz</strong>, nos dedicamos a ofrecer los mejores productos en portátiles y computadores gaming.</p>
+
+      <h3>Portátiles</h3>
+    <div class="galeria-productos">
+  <div class="producto">
+    <img src="imagenes/portatil1.jpg" alt="Portátil 1">
+    <p>Desde $2.000.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/portatil2.jpg" alt="Portátil 2">
+    <p>Desde $2.100.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/portatil3.jpg" alt="Portátil 3">
+    <p>Desde $2.200.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/portatil4.jpg" alt="Portátil 4">
+    <p>Desde $2.300.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/portatil5.jpg" alt="Portátil 5">
+    <p>Desde $2.400.000</p>
+    <button>Comprar</button>
+  </div>
+</div>
+
+<h3>Computadores Gaming</h3>
+<div class="galeria-productos">
+  <div class="producto">
+    <img src="imagenes/gaming1.jpg" alt="Gaming 1">
+    <p>Desde $2.500.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/gaming2.jpg" alt="Gaming 2">
+    <p>Desde $2.600.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/gaming3.jpg" alt="Gaming 3">
+    <p>Desde $2.700.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/gaming4.jpg" alt="Gaming 4">
+    <p>Desde $2.800.000</p>
+    <button>Comprar</button>
+  </div>
+  <div class="producto">
+    <img src="imagenes/gaming5.jpg" alt="Gaming 5">
+    <p>Desde $2.900.000</p>
+    <button>Comprar</button>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="seccion">
+    <h2>Servicios</h2>
+    <ul>
+      <li><strong>Envío a domicilio:</strong> Recibe tus productos en la puerta de tu casa en menos de 48 horas.</li>
+      <li><strong>Soporte técnico:</strong> Te ofrecemos ayuda y asesoría especializada postventa.</li>
+    </ul>
+  </section>
+
+  <section id="contacto" class="seccion">
+    <h2>Contáctenos</h2>
+    <p><strong>WhatsApp:</strong> +57 300 123 4567</p>
+    <p><strong>Celular:</strong> +57 301 765 4321</p>
+    <p><strong>Dirección:</strong> Calle 123 #45-67, Barranquilla, Colombia</p>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.620678280738!2d-74.80197722581349!3d10.987798989215534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef42d4f1e2fa63b%3A0xa9e960cf3bc12e3f!2sBarranquilla%2C%20Atl%C3%A1ntico!5e0!3m2!1ses-419!2sco!4v1691367794512"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </section>
+
+  <section id="cotizacion" class="seccion">
+  <h2>Solicitud de Cotización</h2>
+
+  <!-- FORMULARIO: envía a procesar.php -->
+   <form id="formCotizacion" action="http://localhost:3000/cotizar" method="POST">
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <label for="ciudad">Ciudad:</label>
+    <select id="ciudad" name="ciudad" required>
+      <option value="">Seleccione...</option>
+      <option>Barranquilla</option>
+      <option>Cartagena</option>
+      <option>Bogotá</option>
+      <option>Santa Marta</option>
+      <option>Valledupar</option>
+      <option>Cali</option>
+      <option>Pereira</option>
+      <option>Leticia</option>
+      <option>Rioacha</option>
+      <option>Popayan</option>
+    </select>
+
+    <label for="direccion">Dirección:</label>
+    <input type="text" id="direccion" name="direccion" required>
+
+    <label for="celular">Celular:</label>
+    <input type="tel" id="celular" name="celular" required>
+
+    <h3>Productos (marque y coloque cantidad)</h3>
+
+    <!-- Cada bloque usa items[index][...] para que en PHP llegue como $_POST['items'][index] -->
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[0][sel]" value="1"> Portátil 1 (Desde $2.000.000)
+      </label>
+      <input type="hidden" name="items[0][producto]" value="Portátil 1">
+      <input type="hidden" name="items[0][precio]" value="2000000">
+      <input type="number" name="items[0][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[1][sel]" value="1"> Portátil 2 (Desde $2.100.000)
+      </label>
+      <input type="hidden" name="items[1][producto]" value="Portátil 2">
+      <input type="hidden" name="items[1][precio]" value="2100000">
+      <input type="number" name="items[1][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[2][sel]" value="1"> Portátil 3 (Desde $2.200.000)
+      </label>
+      <input type="hidden" name="items[2][producto]" value="Portátil 3">
+      <input type="hidden" name="items[2][precio]" value="2200000">
+      <input type="number" name="items[2][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[3][sel]" value="1"> Portátil 4 (Desde $2.300.000)
+      </label>
+      <input type="hidden" name="items[3][producto]" value="Portátil 4">
+      <input type="hidden" name="items[3][precio]" value="2300000">
+      <input type="number" name="items[3][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[4][sel]" value="1"> Portátil 5 (Desde $2.400.000)
+      </label>
+      <input type="hidden" name="items[4][producto]" value="Portátil 5">
+      <input type="hidden" name="items[4][precio]" value="2400000">
+      <input type="number" name="items[4][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[5][sel]" value="1"> Gaming 1 (Desde $2.500.000)
+      </label>
+      <input type="hidden" name="items[5][producto]" value="Gaming 1">
+      <input type="hidden" name="items[5][precio]" value="2500000">
+      <input type="number" name="items[5][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[6][sel]" value="1"> Gaming 2 (Desde $2.600.000)
+      </label>
+      <input type="hidden" name="items[6][producto]" value="Gaming 2">
+      <input type="hidden" name="items[6][precio]" value="2600000">
+      <input type="number" name="items[6][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[7][sel]" value="1"> Gaming 3 (Desde $2.700.000)
+      </label>
+      <input type="hidden" name="items[7][producto]" value="Gaming 3">
+      <input type="hidden" name="items[7][precio]" value="2700000">
+      <input type="number" name="items[7][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[8][sel]" value="1"> Gaming 4 (Desde $2.800.000)
+      </label>
+      <input type="hidden" name="items[8][producto]" value="Gaming 4">
+      <input type="hidden" name="items[8][precio]" value="2800000">
+      <input type="number" name="items[8][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div class="producto-item">
+      <label>
+        <input type="checkbox" name="items[9][sel]" value="1"> Gaming 5 (Desde $2.900.000)
+      </label>
+      <input type="hidden" name="items[9][producto]" value="Gaming 5">
+      <input type="hidden" name="items[9][precio]" value="2900000">
+      <input type="number" name="items[9][cantidad]" min="0" value="0" placeholder="Cantidad">
+    </div>
+
+    <div style="margin-top:16px;">
+      <button type="submit">Enviar datos</button>
+      <button type="button" onclick="window.location.href='index.html'">Cancelar</button>
+    </div>
+  </form>
+</section>
+
+  <footer>
+    <p>&copy; 2025 TechZone. Todos los derechos reservados.</p>
+  </footer>
+  
+</body>
+</html>
